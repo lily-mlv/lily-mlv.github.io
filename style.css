@@ -15,6 +15,17 @@ img {
     height: auto;
 }
 
+.logo-rotate {
+  transition: transform 2s ease;
+  display: inline-block;
+}
+
+.logo-rotate:hover {
+  transform: rotate(380deg);
+}
+
+
+
 /* TYPO */
 
 @font-face {
@@ -80,6 +91,14 @@ p {
     font-size: clamp(16px, 1.5vw, 20px);
     font-weight: 250;
     font-style: normal;
+}
+
+.p1 {
+    margin: clamp(12px, 2vw, 26px);
+    padding: clamp(12px, 2vw, 26px) clamp(8px, 1.5vw, 12px);
+    text-align: left;
+    font-family: "Neco-Regular", sans-serif;
+    font-size: clamp(16px, 1.5vw, 20px);
 }
 
 h5 {
@@ -160,6 +179,17 @@ span {
    text-align: right;
    font-size: 16px; 
 
+}
+
+.liens {
+    margin: 16px;
+    text-align: left;
+    font-size: clamp(11px, 1.7vw, 20px);
+    gap: clamp(4px, 1vw, 10px);
+}
+
+.gras {
+  font-weight: 500;
 }
 
 /* LIENS PRINCIPAUX */
@@ -309,6 +339,7 @@ main a:hover span {
     font-size: 14px;
     justify-content: space-between;
 }
+
 
 .header-actions {
     display: grid;
